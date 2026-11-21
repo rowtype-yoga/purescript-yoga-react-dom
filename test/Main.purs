@@ -1,36 +1,12 @@
 module Test.Main where
 
 import Prelude
-import Yoga.React.DOM.HTML as H
+
 import Effect (Effect)
-import Effect.Class.Console (log)
-import Yoga.React.DOM.Server (renderToStaticMarkup, renderToString)
-import Yoga.React.DOM.HTML.Tfoot (tfoot)
-import React.Basic (JSX)
-import Yoga.React.DOM.Internal (text)
-import Yoga.React.DOM.HTML.Blockquote (blockquote) as H
-import Node.FS.Aff (writeTextFile)
 import Effect.Aff (launchAff_)
-import Node.Encoding (Encoding(UTF8))
-import Example (mkExample)
+import Test.Events as Events
+import Test.Spec.Reporter.Console (consoleReporter)
+import Test.Spec.Runner (runSpec)
 
 main :: Effect Unit
-main = do
-  exampleApp <- mkExample
-  launchAff_ do
-    writeTextFile UTF8 "index.html" (renderToStaticMarkup (example exampleApp))
-
-example :: ({} -> JSX) -> JSX
-example exampleApp = H.html {}
-  [ H.head {}
-      [ H.title "My Web Page"
-      , H.meta { charSet: "UTF-8" }
-      , H.meta { name: "viewport", content: "width=device-width, initial-scale=1.0" }
-      , H.link { rel: "stylesheet", href: "styles.css" }
-      , H.style {} "body { background-color: #f0f0f2; }"
-      , H.script { src: "https://cdn.tailwindcss.com" }
-      , H.body { className: "w-full" } $
-          H.div_ { id: "react-root", dangerouslySetInnerHTML: { __html: renderToString $ exampleApp {} } }
-      , H.script { src: "index.js" }
-      ]
-  ]
+main = launchAff_ $ runSpec [ consoleReporter ] Events.spec

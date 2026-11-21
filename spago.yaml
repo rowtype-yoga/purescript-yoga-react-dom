@@ -22,11 +22,10 @@ package:
     dependencies:
       - console
       - spec
-      - node-fs
       - aff
-      - node-buffer
-      - foldable-traversable
-      - tuples
+      - effect
+      - refs
+      - unsafe-coerce
   # Optional section for configuring the `spago publish` command.
   # If you intend to publish your package, this section becomes mandatory.
   publish:

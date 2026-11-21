@@ -2,8 +2,9 @@ module Yoga.React.DOM.HTML.Input (input) where
 
 
 import Yoga.React.DOM.Attributes (BaseAttributesR)
+import Effect (Effect)
+import Prelude
 import Yoga.React.DOM.Internal (FFIComponent_, createBuiltinElement_)
-import React.Basic.Events (EventHandler)
 
 -- | The `<input>` HTML element represents a field for user input.
 -- |
@@ -41,6 +42,6 @@ type InputAttributes = BaseAttributesR
   , accept :: String
   , autocomplete :: String
   , form :: String
-  , onChange :: EventHandler
+  , onChange :: String -> Effect Unit
   )
 

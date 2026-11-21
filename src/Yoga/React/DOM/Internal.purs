@@ -3,6 +3,7 @@ module Yoga.React.DOM.Internal where
 import Prelude
 
 import Data.Function.Uncurried (Fn2, Fn3, runFn2, runFn3)
+import Effect (Effect)
 import Prim.Boolean (False, True)
 import Prim.Row (class Cons, class Union)
 import Prim.RowList (class RowToList, RowList)
@@ -44,10 +45,30 @@ class IsJSX a
 
 instance IsJSX JSX
 instance IsJSX String
+instance IsJSX Int
+instance IsJSX Number
 instance (TypeEquals a JSX) => IsJSX (Array a)
 
 text :: String -> JSX
 text = unsafeCoerce
+
+-- | A React synthetic event, as handed to an event handler.
+foreign import data SyntheticEvent :: Type
+
+-- | Opt out of the default value-extraction for an event handler and receive
+-- | the whole event instead. Use where the convenient `String`-typed handler
+-- | isn't enough — e.g. to read modifier keys or call `preventDefault`.
+-- |
+-- | ```purescript
+-- | input { onChange: rawEvent \e -> log (targetValue e) }
+-- | ```
+foreign import rawEvent :: (SyntheticEvent -> Effect Unit) -> (String -> Effect Unit)
+
+-- | `event.target.value` — the text content of the event's target element.
+foreign import targetValue :: SyntheticEvent -> String
+
+-- | `event.target.checked` — the checked state of a checkbox/radio target.
+foreign import targetChecked :: SyntheticEvent -> Boolean
 
 appendIsJSX :: forall a b. IsJSX a => IsJSX b => a -> b -> JSX
 appendIsJSX a b = unsafeCoerce a <> unsafeCoerce b
