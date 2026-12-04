@@ -56,11 +56,11 @@ instance Handles e (Effect Unit) where
   wrapHandler eff = \_ -> eff
 -- bare `String` handler, forms only — the value is extracted for you
 else instance Handles FormEvent (String -> Effect Unit) where
-  wrapHandler f = \r -> f (targetValue (unsafeCoerce r))
+  wrapHandler f = f <<< targetValue <<< unsafeCoerce
 -- typed handler — the argument is forced to be exactly the category `e`, so
 -- the accessors you may call are exactly the sound ones
 else instance Handles e (e -> Effect Unit) where
-  wrapHandler f = \r -> f (unsafeCoerce r)
+  wrapHandler f = f <<< unsafeCoerce
 
 -- | Maps a handler prop name (`onClick`, `onKeyDown`, …) to its event category.
 -- | This is the single source of truth for which event a handler receives.

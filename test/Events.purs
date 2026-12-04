@@ -35,7 +35,7 @@ spec = describe "typed events" do
 
   it "a bare String handler on a form extracts target.value" do
     seen <- Ref.new "" # liftEffect
-    let handle = wrapHandler @FormEvent (\entered -> Ref.write entered seen)
+    let handle = wrapHandler @FormEvent \entered -> Ref.write entered seen
     handle formEvent # liftEffect
     result <- Ref.read seen # liftEffect
     result `shouldEqual` "typed!"
