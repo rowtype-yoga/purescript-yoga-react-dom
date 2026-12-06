@@ -42,6 +42,9 @@ type InputAttributes = BaseAttributesR
   , accept :: String
   , autocomplete :: String
   , form :: String
+  , min :: String
+  , max :: String
+  , step :: String
   , onChange :: String -> Effect Unit
   )
 

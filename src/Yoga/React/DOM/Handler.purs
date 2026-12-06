@@ -1,35 +1,39 @@
+-- | Handlers that read their event, for the props that type their handler as a bare
+-- | `Effect Unit`: `createElement` hands a handler that takes an argument the React event.
+-- |
+-- | ```purescript
+-- | canvas { onClick: onClick \event -> log (show event.clientX) }
+-- | ```
 module Yoga.React.DOM.Handler where
 
 import Prelude
-import Effect.Uncurried (mkEffectFn1)
 import Effect (Effect)
 import Yoga.React.DOM.Event (FocusEvent, MouseEvent)
-import React.Basic.Events (EventHandler)
 import Unsafe.Coerce (unsafeCoerce)
 
-onClick :: (MouseEvent -> Effect Unit) -> EventHandler
-onClick = mkEffectFn1 <<< unsafeCoerce
+onClick :: (MouseEvent -> Effect Unit) -> Effect Unit
+onClick = unsafeCoerce
 
-onFocus :: (FocusEvent -> Effect Unit) -> EventHandler
-onFocus = mkEffectFn1 <<< unsafeCoerce
+onFocus :: (FocusEvent -> Effect Unit) -> Effect Unit
+onFocus = unsafeCoerce
 
-onBlur :: (FocusEvent -> Effect Unit) -> EventHandler
-onBlur = mkEffectFn1 <<< unsafeCoerce
+onBlur :: (FocusEvent -> Effect Unit) -> Effect Unit
+onBlur = unsafeCoerce
 
-onMouseEnter :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseEnter = mkEffectFn1 <<< unsafeCoerce
+onMouseEnter :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseEnter = unsafeCoerce
 
-onMouseLeave :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseLeave = mkEffectFn1 <<< unsafeCoerce
+onMouseLeave :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseLeave = unsafeCoerce
 
-onMouseOver :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseOver = mkEffectFn1 <<< unsafeCoerce
+onMouseOver :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseOver = unsafeCoerce
 
-onMouseOut :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseOut = mkEffectFn1 <<< unsafeCoerce
+onMouseOut :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseOut = unsafeCoerce
 
-onMouseDown :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseDown = mkEffectFn1 <<< unsafeCoerce
+onMouseDown :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseDown = unsafeCoerce
 
-onMouseMove :: (MouseEvent -> Effect Unit) -> EventHandler
-onMouseMove = mkEffectFn1 <<< unsafeCoerce
+onMouseMove :: (MouseEvent -> Effect Unit) -> Effect Unit
+onMouseMove = unsafeCoerce

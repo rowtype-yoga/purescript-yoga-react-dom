@@ -60,6 +60,19 @@ type MouseEvent =
       )
   }
 
+type KeyboardEvent =
+  { | ReactEventObject
+      ( altKey :: Boolean
+      , code :: String
+      , ctrlKey :: Boolean
+      , key :: String
+      , location :: Int
+      , metaKey :: Boolean
+      , repeat :: Boolean
+      , shiftKey :: Boolean
+      )
+  }
+
 type AnimationEvent =
   { | ReactEventObject
       ( animationName :: String
