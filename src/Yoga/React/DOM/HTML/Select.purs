@@ -2,8 +2,9 @@ module Yoga.React.DOM.HTML.Select (select) where
 
 
 import Yoga.React.DOM.Attributes (BaseAttributesR)
+import Effect (Effect)
+import Prelude
 import Yoga.React.DOM.Internal (FFIComponent, createBuiltinElement)
-import React.Basic.Events (EventHandler)
 
 -- | The `<select>` HTML element represents a control that provides a menu of options.
 -- |
@@ -22,5 +23,5 @@ select = createBuiltinElement "select"
 type SelectAttributes = BaseAttributesR
   ( name :: String
   , value :: String
-  , onChange :: EventHandler
+  , onChange :: String -> Effect Unit
   )

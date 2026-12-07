@@ -2,8 +2,9 @@ module Yoga.React.DOM.HTML.Textarea (textarea) where
 
 
 import Yoga.React.DOM.Attributes (BaseAttributesR)
+import Effect (Effect)
+import Prelude
 import Yoga.React.DOM.Internal (FFIComponent_, createBuiltinElement_)
-import React.Basic.Events (EventHandler)
 
 -- | The `<textarea>` HTML element represents a multi-line plain-text editing control.
 -- |
@@ -38,5 +39,5 @@ type TextareaAttributes = BaseAttributesR
   , readOnly :: Boolean
   , required :: Boolean
   , wrap :: String
-  , onChange :: EventHandler
+  , onChange :: String -> Effect Unit
   )

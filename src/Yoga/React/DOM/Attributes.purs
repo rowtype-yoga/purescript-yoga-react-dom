@@ -5,7 +5,7 @@ import Prelude
 import Yoga.React.DOM.Attributes.AutoCapitalize (AutoCapitalize)
 import Yoga.React.DOM.Attributes.InputMode (InputMode)
 import Yoga.React.DOM.Attributes.YesOrNo (YesOrNo)
-import Yoga.React.DOM.Event (TouchEvent)
+import Yoga.React.DOM.Event (FocusEvent, KeyboardEvent, MouseEvent, PointerEvent, TouchEvent)
 import Data.Nullable (Nullable)
 import Effect (Effect)
 import Effect.Uncurried (EffectFn1, mkEffectFn1)
@@ -14,7 +14,6 @@ import React.Basic (Ref) as React
 import Type.Row (type (+))
 import Unsafe.Coerce (unsafeCoerce)
 import Yoga.React.DOM.Internal (CSS)
-import React.Basic.Events (EventHandler)
 
 --type BaseAttributes = BaseAttributesR ()
 type BaseAttributes = BaseAttributesF Id ()
@@ -81,92 +80,96 @@ newtype ReactEventHandler e = ReactEventHandler (EffectFn1 e Unit)
 
 type BaseHTMLHandlersF :: forall k. (Type -> k) -> Row k -> Row k
 type BaseHTMLHandlersF f r =
-  ( onAnimationEnd :: f EventHandler
-  , onAnimationEndCapture :: f EventHandler
-  , onAnimationIteration :: f EventHandler
-  , onAnimationIterationCapture :: f EventHandler
-  , onAnimationStart :: f EventHandler
-  , onAnimationStartCapture :: f EventHandler
-  , onAuxClick :: f EventHandler
-  , onAuxClickCapture :: f EventHandler
-  , onBeforeInput :: f EventHandler
-  , onBeforeInputCapture :: f EventHandler
-  , onBlur :: f EventHandler
-  , onBlurCapture :: f EventHandler
-  , onClick :: f EventHandler
-  , onClickCapture :: f EventHandler
-  , onCompositionEnd :: f EventHandler
-  , onCompositionEndCapture :: f EventHandler
-  , onCompositionStart :: f EventHandler
-  , onCompositionStartCapture :: f EventHandler
-  , onCompositionUpdate :: f EventHandler
-  , onCompositionUpdateCapture :: f EventHandler
-  , onContextMenu :: f EventHandler
-  , onContextMenuCapture :: f EventHandler
-  , onCopy :: f EventHandler
-  , onCopyCapture :: f EventHandler
-  , onCut :: f EventHandler
-  , onCutCapture :: f EventHandler
-  , onDoubleClick :: f EventHandler
-  , onDoubleClickCapture :: f EventHandler
-  , onDrag :: f EventHandler
-  , onDragCapture :: f EventHandler
-  , onDragEnd :: f EventHandler
-  , onDragEndCapture :: f EventHandler
-  , onDragEnter :: f EventHandler
-  , onDragEnterCapture :: f EventHandler
-  , onDragStart :: f EventHandler
-  , onDragStartCapture :: f EventHandler
-  , onDrop :: f EventHandler
-  , onDropCapture :: f EventHandler
-  , onFocus :: f EventHandler
-  , onFocusCapture :: f EventHandler
-  , onGotPointerCapture :: f EventHandler
-  , onGotPointerCaptureCapture :: f EventHandler
-  , onMouseDown :: f EventHandler
-  , onMouseDownCapture :: f EventHandler
-  , onMouseEnter :: f EventHandler
-  , onMouseEnterCapture :: f EventHandler
-  , onMouseLeave :: f EventHandler
-  , onMouseLeaveCapture :: f EventHandler
-  , onMouseMove :: f EventHandler
-  , onMouseMoveCapture :: f EventHandler
-  , onMouseOut :: f EventHandler
-  , onMouseOutCapture :: f EventHandler
-  , onMouseUp :: f EventHandler
-  , onMouseUpCapture :: f EventHandler
-  , onPointerCancel :: f EventHandler
-  , onPointerCancelCapture :: f EventHandler
-  , onPointerDown :: f EventHandler
-  , onPointerDownCapture :: f EventHandler
-  , onPointerEnter :: f EventHandler
-  , onPointerEnterCapture :: f EventHandler
-  , onPointerLeave :: f EventHandler
-  , onPointerLeaveCapture :: f EventHandler
-  , onPointerMove :: f EventHandler
-  , onPointerMoveCapture :: f EventHandler
-  , onPointerOut :: f EventHandler
-  , onPointerOutCapture :: f EventHandler
-  , onPointerUp :: f EventHandler
-  , onPointerUpCapture :: f EventHandler
-  , onPaste :: f EventHandler
-  , onPasteCapture :: f EventHandler
-  , onScroll :: f EventHandler
-  , onScrollCapture :: f EventHandler
-  , onSelect :: f EventHandler
-  , onSelectCapture :: f EventHandler
-  , onTouchCancel :: f EventHandler
-  , onTouchCancelCapture :: f EventHandler
-  , onTouchEnd :: f (EffectFn1 TouchEvent Unit)
-  , onTouchEndCapture :: f (EffectFn1 TouchEvent Unit)
-  , onTouchMove :: f EventHandler
-  , onTouchMoveCapture :: f EventHandler
-  , onTouchStart :: f EventHandler
-  , onTouchStartCapture :: f EventHandler
-  , onTransitionEnd :: f EventHandler
-  , onTransitionEndCapture :: f EventHandler
-  , onWheel :: f EventHandler
-  , onWheelCapture :: f EventHandler
+  ( onAnimationEnd :: f (Effect Unit)
+  , onAnimationEndCapture :: f (Effect Unit)
+  , onAnimationIteration :: f (Effect Unit)
+  , onAnimationIterationCapture :: f (Effect Unit)
+  , onAnimationStart :: f (Effect Unit)
+  , onAnimationStartCapture :: f (Effect Unit)
+  , onAuxClick :: f (MouseEvent -> Effect Unit)
+  , onAuxClickCapture :: f (MouseEvent -> Effect Unit)
+  , onBeforeInput :: f (Effect Unit)
+  , onBeforeInputCapture :: f (Effect Unit)
+  , onBlur :: f (FocusEvent -> Effect Unit)
+  , onBlurCapture :: f (FocusEvent -> Effect Unit)
+  , onClick :: f (MouseEvent -> Effect Unit)
+  , onClickCapture :: f (MouseEvent -> Effect Unit)
+  , onCompositionEnd :: f (Effect Unit)
+  , onCompositionEndCapture :: f (Effect Unit)
+  , onCompositionStart :: f (Effect Unit)
+  , onCompositionStartCapture :: f (Effect Unit)
+  , onCompositionUpdate :: f (Effect Unit)
+  , onCompositionUpdateCapture :: f (Effect Unit)
+  , onContextMenu :: f (MouseEvent -> Effect Unit)
+  , onContextMenuCapture :: f (MouseEvent -> Effect Unit)
+  , onCopy :: f (Effect Unit)
+  , onCopyCapture :: f (Effect Unit)
+  , onCut :: f (Effect Unit)
+  , onCutCapture :: f (Effect Unit)
+  , onDoubleClick :: f (MouseEvent -> Effect Unit)
+  , onDoubleClickCapture :: f (MouseEvent -> Effect Unit)
+  , onDrag :: f (Effect Unit)
+  , onDragCapture :: f (Effect Unit)
+  , onDragEnd :: f (Effect Unit)
+  , onDragEndCapture :: f (Effect Unit)
+  , onDragEnter :: f (Effect Unit)
+  , onDragEnterCapture :: f (Effect Unit)
+  , onDragStart :: f (Effect Unit)
+  , onDragStartCapture :: f (Effect Unit)
+  , onDrop :: f (Effect Unit)
+  , onDropCapture :: f (Effect Unit)
+  , onFocus :: f (FocusEvent -> Effect Unit)
+  , onFocusCapture :: f (FocusEvent -> Effect Unit)
+  , onGotPointerCapture :: f (PointerEvent -> Effect Unit)
+  , onGotPointerCaptureCapture :: f (PointerEvent -> Effect Unit)
+  , onKeyDown :: f (KeyboardEvent -> Effect Unit)
+  , onKeyDownCapture :: f (KeyboardEvent -> Effect Unit)
+  , onKeyUp :: f (KeyboardEvent -> Effect Unit)
+  , onKeyUpCapture :: f (KeyboardEvent -> Effect Unit)
+  , onMouseDown :: f (MouseEvent -> Effect Unit)
+  , onMouseDownCapture :: f (MouseEvent -> Effect Unit)
+  , onMouseEnter :: f (MouseEvent -> Effect Unit)
+  , onMouseEnterCapture :: f (MouseEvent -> Effect Unit)
+  , onMouseLeave :: f (MouseEvent -> Effect Unit)
+  , onMouseLeaveCapture :: f (MouseEvent -> Effect Unit)
+  , onMouseMove :: f (MouseEvent -> Effect Unit)
+  , onMouseMoveCapture :: f (MouseEvent -> Effect Unit)
+  , onMouseOut :: f (MouseEvent -> Effect Unit)
+  , onMouseOutCapture :: f (MouseEvent -> Effect Unit)
+  , onMouseUp :: f (MouseEvent -> Effect Unit)
+  , onMouseUpCapture :: f (MouseEvent -> Effect Unit)
+  , onPointerCancel :: f (PointerEvent -> Effect Unit)
+  , onPointerCancelCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerDown :: f (PointerEvent -> Effect Unit)
+  , onPointerDownCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerEnter :: f (PointerEvent -> Effect Unit)
+  , onPointerEnterCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerLeave :: f (PointerEvent -> Effect Unit)
+  , onPointerLeaveCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerMove :: f (PointerEvent -> Effect Unit)
+  , onPointerMoveCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerOut :: f (PointerEvent -> Effect Unit)
+  , onPointerOutCapture :: f (PointerEvent -> Effect Unit)
+  , onPointerUp :: f (PointerEvent -> Effect Unit)
+  , onPointerUpCapture :: f (PointerEvent -> Effect Unit)
+  , onPaste :: f (Effect Unit)
+  , onPasteCapture :: f (Effect Unit)
+  , onScroll :: f (Effect Unit)
+  , onScrollCapture :: f (Effect Unit)
+  , onSelect :: f (Effect Unit)
+  , onSelectCapture :: f (Effect Unit)
+  , onTouchCancel :: f (Effect Unit)
+  , onTouchCancelCapture :: f (Effect Unit)
+  , onTouchEnd :: f (TouchEvent -> Effect Unit)
+  , onTouchEndCapture :: f (TouchEvent -> Effect Unit)
+  , onTouchMove :: f (Effect Unit)
+  , onTouchMoveCapture :: f (Effect Unit)
+  , onTouchStart :: f (Effect Unit)
+  , onTouchStartCapture :: f (Effect Unit)
+  , onTransitionEnd :: f (Effect Unit)
+  , onTransitionEndCapture :: f (Effect Unit)
+  , onWheel :: f (Effect Unit)
+  , onWheelCapture :: f (Effect Unit)
   | r
   )
 

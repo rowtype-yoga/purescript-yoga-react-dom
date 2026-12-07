@@ -1,0 +1,9 @@
+export const clientX = (e) => e?.clientX ?? 0;
+export const clientY = (e) => e?.clientY ?? 0;
+export const button = (e) => e?.button ?? 0;
+export const key = (e) => e?.key ?? "";
+export const code = (e) => e?.code ?? "";
+export const shiftKey = (e) => e?.shiftKey ?? false;
+export const metaKey = (e) => e?.metaKey ?? false;
+export const targetValue = (e) => e?.target?.value ?? "";
+export const targetChecked = (e) => e?.target?.checked ?? false;

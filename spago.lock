@@ -59,11 +59,10 @@
           "dependencies": [
             "aff",
             "console",
-            "foldable-traversable",
-            "node-buffer",
-            "node-fs",
+            "effect",
+            "refs",
             "spec",
-            "tuples"
+            "unsafe-coerce"
           ]
         }
       }
@@ -116,12 +115,6 @@
         "lists",
         "prelude"
       ]
-    },
-    "arraybuffer-types": {
-      "type": "registry",
-      "version": "3.0.2",
-      "integrity": "sha256-p05cJnSkyeoB7VHzMyc2Eb1RwUaB7Nl0sQSqEGNEUD8=",
-      "dependencies": []
     },
     "arrays": {
       "type": "registry",
@@ -558,89 +551,6 @@
       "dependencies": [
         "prelude",
         "safe-coerce"
-      ]
-    },
-    "node-buffer": {
-      "type": "registry",
-      "version": "9.0.0",
-      "integrity": "sha256-RdQjilmEHqsT4fwpCr8Mavw8KTafYrS3ZM6zeAAVAl8=",
-      "dependencies": [
-        "arraybuffer-types",
-        "effect",
-        "functions",
-        "maybe",
-        "nullable",
-        "partial",
-        "prelude",
-        "st",
-        "unsafe-coerce"
-      ]
-    },
-    "node-event-emitter": {
-      "type": "registry",
-      "version": "3.0.0",
-      "integrity": "sha256-wodx71NxJBPXOaawFn01V1ByYB2vT+I3RuV2giOVKMg=",
-      "dependencies": [
-        "effect",
-        "either",
-        "functions",
-        "maybe",
-        "nullable",
-        "prelude",
-        "unsafe-coerce"
-      ]
-    },
-    "node-fs": {
-      "type": "registry",
-      "version": "9.2.0",
-      "integrity": "sha256-fxioTSm9y47WuYs9F/7nxCh/RVDCl3Kr3Hg779J4SJA=",
-      "dependencies": [
-        "aff",
-        "datetime",
-        "effect",
-        "either",
-        "enums",
-        "exceptions",
-        "functions",
-        "integers",
-        "js-date",
-        "maybe",
-        "node-buffer",
-        "node-path",
-        "node-streams",
-        "nullable",
-        "partial",
-        "prelude",
-        "strings"
-      ]
-    },
-    "node-path": {
-      "type": "registry",
-      "version": "5.0.1",
-      "integrity": "sha256-j7n/SmpVz0FOMJl4XZop3ofJ+MeIPkMNqUEUKHEL6Us=",
-      "dependencies": [
-        "effect"
-      ]
-    },
-    "node-streams": {
-      "type": "registry",
-      "version": "9.0.1",
-      "integrity": "sha256-yuVGm/R/tBr4Nphi+a1a984Z0fkmN9Q5wWtSmbmJTpA=",
-      "dependencies": [
-        "aff",
-        "arrays",
-        "effect",
-        "either",
-        "exceptions",
-        "maybe",
-        "node-buffer",
-        "node-event-emitter",
-        "nullable",
-        "prelude",
-        "refs",
-        "st",
-        "tailrec",
-        "unsafe-coerce"
       ]
     },
     "nonempty": {
