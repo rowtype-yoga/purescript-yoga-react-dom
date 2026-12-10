@@ -30,9 +30,6 @@
               "react-basic-hooks": ">=8.2.0 <9.0.0"
             },
             {
-              "record": ">=4.0.0 <5.0.0"
-            },
-            {
               "type-equality": ">=4.0.1 <5.0.0"
             },
             {
@@ -72,8 +69,8 @@
   "packages": {
     "aff": {
       "type": "registry",
-      "version": "8.0.0",
-      "integrity": "sha256-9BRIrSdRoYybfiUmBqgKJ66cPqxYHb277bVWQMn/9sg=",
+      "version": "8.0.1",
+      "integrity": "sha256-kTVlOjB/xYw3uB/9k2+M0hhoV3ALjTGNRDmiuVyjq+Y=",
       "dependencies": [
         "control",
         "datetime",
@@ -118,8 +115,8 @@
     },
     "arrays": {
       "type": "registry",
-      "version": "7.3.0",
-      "integrity": "sha256-GD4z7LCi9wzi7FCQqbWhvs8paoUK9NO+HwgXZ+KP8Rk=",
+      "version": "7.3.1",
+      "integrity": "sha256-UMLGsydpw2F4n++tqeR0vf+3UxmNKU33FVqGCuklXFE=",
       "dependencies": [
         "bifunctors",
         "control",
@@ -139,8 +136,8 @@
     },
     "avar": {
       "type": "registry",
-      "version": "5.0.1",
-      "integrity": "sha256-8V4SxF4TIWZ9Ik1P4lPzIRUAZeFBe8w5WA2VcCEKsIk=",
+      "version": "5.0.2",
+      "integrity": "sha256-uIOpg6nu0hgScxS0nlkd2Wf1aTR3jsTDy7GBPzvyT+Q=",
       "dependencies": [
         "aff",
         "effect",
@@ -153,8 +150,8 @@
     },
     "bifunctors": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-CvZRb8uI75eKIqiYntR+k05Wk6tKlMS5w8sCA2AFna0=",
+      "version": "6.1.1",
+      "integrity": "sha256-2KI5WXHQpFOdTKQBX2TkiZx6Ap3x2XDihqWO6QsFPW4=",
       "dependencies": [
         "const",
         "either",
@@ -165,8 +162,8 @@
     },
     "catenable-lists": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-7+i/MHBLIRh604iCNT4ENWRWE/wuHIotER4kpdX9Ve0=",
+      "version": "7.0.1",
+      "integrity": "sha256-l/VXBYvrt87p/NtUjFG7KUc2Ajns2GbBlMe/v2sYq1o=",
       "dependencies": [
         "control",
         "foldable-traversable",
@@ -179,8 +176,8 @@
     },
     "console": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-3T5PPz1mATZmV0C4GzkCkpLlCa5xG7u8ZNgnLrrrI1Q=",
+      "version": "6.1.1",
+      "integrity": "sha256-eaugMKE5E4/lqyt5eCWXOCWJr9UxB+X1F7EMFSm1Wdw=",
       "dependencies": [
         "effect",
         "prelude"
@@ -188,8 +185,8 @@
     },
     "const": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-S+m0lQsxnji0z1XRUmkn+3RFuWJ5CXWuIr1u3i8Bfoc=",
+      "version": "6.0.1",
+      "integrity": "sha256-F7ca/0tBDOJtZwauFTvnEyG6D/4OWuYC3+9OsVDCNY4=",
       "dependencies": [
         "invariant",
         "newtype",
@@ -198,8 +195,8 @@
     },
     "contravariant": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-nuckEWqL80NaPmR/l9AUyrfycNh18XcvlZV9PAamwqc=",
+      "version": "6.0.1",
+      "integrity": "sha256-V1ZZmfEXAZ6McPXS/8kdnmJyAT0OP7s8QLzm23HoDJQ=",
       "dependencies": [
         "const",
         "either",
@@ -210,8 +207,8 @@
     },
     "control": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-0vxyYh5FL+ilxgLo954w1LqCUC0RSIivNNlb9CaNUQg=",
+      "version": "6.0.1",
+      "integrity": "sha256-O/fR+SfgmJvQvXt06LfodU/jqOzWBevph6mU/nNbwT4=",
       "dependencies": [
         "newtype",
         "prelude"
@@ -219,8 +216,8 @@
     },
     "datetime": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-tbv6eDXy6QOD7YSknxYSbsDF32OC2JrNbSBpzMs7Doc=",
+      "version": "6.1.1",
+      "integrity": "sha256-lUN7Y1DaYEz8xsnX3vTNHiKPklC268LsW2SX6UoVxHE=",
       "dependencies": [
         "bifunctors",
         "control",
@@ -242,8 +239,8 @@
     },
     "distributive": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-netyJK4B32PDYHD0tF2AenKgo3urzbI770ycM0pArAo=",
+      "version": "6.0.1",
+      "integrity": "sha256-9mJywvlJN18dnmGQHuimnL4EeB1FzHrINgps4OQpgyk=",
       "dependencies": [
         "identity",
         "newtype",
@@ -254,16 +251,16 @@
     },
     "effect": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-DdqU3bncRTjgMVPPRlAuGHVeajSPEcRaRhNuio7if6s=",
+      "version": "4.0.1",
+      "integrity": "sha256-FfKM8RHkLDztVc9lVYXuZKmrspDWgN728pHPeYnIV3A=",
       "dependencies": [
         "prelude"
       ]
     },
     "either": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-tBHx3PgtH4GZOApZCDkcM7szRTYJinrUrVGWazQCUUg=",
+      "version": "6.1.1",
+      "integrity": "sha256-/l3t6DpchOx5uhvKi6yRZ/EZNjq3s2Uuo+xd+/RRQKU=",
       "dependencies": [
         "control",
         "invariant",
@@ -273,8 +270,8 @@
     },
     "enums": {
       "type": "registry",
-      "version": "6.0.1",
-      "integrity": "sha256-sdZOmLX5+5pASGpvVyT0vSD5BBYQjZiayjV5XiPutso=",
+      "version": "6.0.2",
+      "integrity": "sha256-3L1VOiZpkmDk0ut8VeVmOvwwYSxat222uUykJw7JoyQ=",
       "dependencies": [
         "control",
         "either",
@@ -290,8 +287,8 @@
     },
     "exceptions": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-nRrr+N0wk0TUFOWLR7e1n1oxcXo/X345bQUtoY9lW6A=",
+      "version": "6.1.1",
+      "integrity": "sha256-mCm25teQNOv3z0MnIMCZFr5MkQKjJOI3aeB6ovcNjlc=",
       "dependencies": [
         "effect",
         "either",
@@ -301,16 +298,16 @@
     },
     "exists": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-vtLbrWNaI+pzx/2fw2AQnCovoLtcosClIhjO26QKkh8=",
+      "version": "6.0.1",
+      "integrity": "sha256-E5X/LtEgT5kZGlD8Tm4Q2Y1d2GHECI4zQy+KXyfCy90=",
       "dependencies": [
         "unsafe-coerce"
       ]
     },
     "foldable-traversable": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-NGGWyCio/xjce6fPP7y3wwg7CheqllID6aJudDxbWhA=",
+      "version": "6.0.1",
+      "integrity": "sha256-Lk7qqAwIyset85SPw/dXnO6nUCEfOm+JWz7ifu3py8s=",
       "dependencies": [
         "bifunctors",
         "const",
@@ -327,8 +324,8 @@
     },
     "foreign": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-jiDRMVQfovGsbbA/FzbzYf6iWk9i2b5gNrIjz+gFfsI=",
+      "version": "7.0.1",
+      "integrity": "sha256-g9B+pe+2gOcf3PVrSkgG5y9tZ1WtTygbtwprlT6fBbg=",
       "dependencies": [
         "either",
         "functions",
@@ -343,14 +340,14 @@
     },
     "forgetmenot": {
       "type": "registry",
-      "version": "0.1.0",
-      "integrity": "sha256-YYLWpHQwJ1zKmPxLo7sZOk+kYuKOpOpRhdz9vwI/p7Q=",
+      "version": "0.1.1",
+      "integrity": "sha256-vEnSgjRGEODbs0go0lplGfbl7gBOb1vistoch0qJiU0=",
       "dependencies": []
     },
     "fork": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-0keBVeZZg1eCZEy/En1CohVW829gQUqKtqBNIRa93/A=",
+      "version": "6.0.1",
+      "integrity": "sha256-ODW/hBqva1r0giTjwDYoN/mihRGmmUrMiCpJ34DLn+Y=",
       "dependencies": [
         "aff",
         "prelude",
@@ -359,8 +356,8 @@
     },
     "free": {
       "type": "registry",
-      "version": "7.1.0",
-      "integrity": "sha256-tUBInfUpRQEw4u94GWcYW7EYdmSdDHSRn88a+C0eltU=",
+      "version": "7.2.0",
+      "integrity": "sha256-krd1dX0v1rRvjD5TOizF0TI3FZwAYp39AO1oTLcVns0=",
       "dependencies": [
         "catenable-lists",
         "control",
@@ -371,7 +368,9 @@
         "invariant",
         "lazy",
         "maybe",
+        "newtype",
         "prelude",
+        "safe-coerce",
         "tailrec",
         "transformers",
         "tuples",
@@ -380,16 +379,16 @@
     },
     "functions": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-0jgtOr+SFO4UScKc40oA/9Vdcf2rLn3h3vZlY0KfqVo=",
+      "version": "6.0.1",
+      "integrity": "sha256-AjVdvQ5unhbkabhB+ux6t7fjdmV43xborNNTRiHdIcU=",
       "dependencies": [
         "prelude"
       ]
     },
     "functors": {
       "type": "registry",
-      "version": "5.0.0",
-      "integrity": "sha256-W1o/4wcp6S3chodYL8uixlXK2mfr1L+SzM1R+whqUco=",
+      "version": "5.0.1",
+      "integrity": "sha256-rz/j3JeMvZ28ThSGfvxd3CIHwey6E50v4Y04mXBvH4M=",
       "dependencies": [
         "bifunctors",
         "const",
@@ -408,8 +407,8 @@
     },
     "gen": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-kyOateeOtQa07vfTMYeSuCKdelgKE1R65fwKkZ10wsY=",
+      "version": "4.0.1",
+      "integrity": "sha256-fyxemigzCZpTGERfqS1ph0t56dmu0T2nR//5fCwNS+A=",
       "dependencies": [
         "either",
         "foldable-traversable",
@@ -425,8 +424,8 @@
     },
     "identity": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-RY/iXPpxpqvKHYfJeFVNI1J06kohB9rbtWYuha8t0LE=",
+      "version": "6.0.1",
+      "integrity": "sha256-+BgKYz7/paLgvji9J/4PMWgVFxq8tnJFiVgUXxArBb4=",
       "dependencies": [
         "control",
         "invariant",
@@ -436,8 +435,8 @@
     },
     "indexed-monad": {
       "type": "registry",
-      "version": "3.0.0",
-      "integrity": "sha256-84PslUkPKyrFUGeq981auE+zODsQO/g8rnqwgcN0zQM=",
+      "version": "3.0.1",
+      "integrity": "sha256-N9ppJHsZqJEBTsm4Xb9baI9RN0XGHANupYPqYSmgkOI=",
       "dependencies": [
         "newtype",
         "prelude"
@@ -445,8 +444,8 @@
     },
     "integers": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-Y8yozC1uHRLcruobEyv5/bMKzE1BoKJ/olHv6o+bgm8=",
+      "version": "6.0.2",
+      "integrity": "sha256-GBsEN3PtiABoT2VgkapHPnvSoVQxoXixausxBglaWVc=",
       "dependencies": [
         "maybe",
         "numbers",
@@ -455,8 +454,8 @@
     },
     "invariant": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-HyoT1I5qIHRq8RSZji6zZDvqnpVjLw748utrKwZtqsw=",
+      "version": "6.0.1",
+      "integrity": "sha256-EBwamjrACK8rwbsTgBq6dVM8xCgjvksKfL7RR2NtUOc=",
       "dependencies": [
         "control",
         "prelude"
@@ -464,8 +463,8 @@
     },
     "js-date": {
       "type": "registry",
-      "version": "8.0.0",
-      "integrity": "sha256-DNQrp4xYc8o80jtxo0aOkUeXGi6h0Xidkk2ZQ8Y4l5Y=",
+      "version": "8.0.1",
+      "integrity": "sha256-CW3+2x/sVPvF40c0/NUI3dT+D+b2apVVQ17z5Faj3x8=",
       "dependencies": [
         "datetime",
         "effect",
@@ -479,8 +478,8 @@
     },
     "lazy": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-MHRC+1Pc+AjortBp4b/e1e6KpEpsDwaJBNBB7TOL+1I=",
+      "version": "6.0.1",
+      "integrity": "sha256-te6AAVjDDCO/mwbc6AO0kLUnPLTlzncW40FGoXG3vcM=",
       "dependencies": [
         "control",
         "foldable-traversable",
@@ -490,8 +489,8 @@
     },
     "lists": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-/mGd7wLoU+wsTcqii7SSUByxsvwvjnu2PjwAD47yYb4=",
+      "version": "7.0.1",
+      "integrity": "sha256-gDjNt537PmWY5+1rfMJTtE2YfcjhCWAUZ+nVedmzjec=",
       "dependencies": [
         "bifunctors",
         "control",
@@ -509,8 +508,8 @@
     },
     "maybe": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-8X6XEgtZ5lqfkEuc1hWOofnL6mwhk8gSJTxwvbR/SbY=",
+      "version": "6.0.1",
+      "integrity": "sha256-0FQhJpPUrQKdWXwMCn64hZyXOt0kh4qA1awdCPJdnXY=",
       "dependencies": [
         "control",
         "invariant",
@@ -520,8 +519,8 @@
     },
     "media-types": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-3Wyq+vfqJFTmy1k6DGVnXStxtZxgK631wusDPzlFVxg=",
+      "version": "6.0.1",
+      "integrity": "sha256-mAvIjUsORqpYwQ/Db7fhawmeTVDEucS/tpK5pXX4mfk=",
       "dependencies": [
         "newtype",
         "prelude"
@@ -546,8 +545,8 @@
     },
     "newtype": {
       "type": "registry",
-      "version": "5.0.0",
-      "integrity": "sha256-dt6w0cty4OS+Pjt9fsh3iU6ottqSU83mdAZkaEEvo6c=",
+      "version": "5.0.1",
+      "integrity": "sha256-eVRiQ3GUUhfvya7D9QQv9v+BYEI9fk6oZP6bz6rq30I=",
       "dependencies": [
         "prelude",
         "safe-coerce"
@@ -555,8 +554,8 @@
     },
     "nonempty": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-Ctkq8/+KiGqCE53Y/LvibA/coy7ev9HtRZU+GYS7yfQ=",
+      "version": "7.0.1",
+      "integrity": "sha256-CrZbUHcjQ/+s5EIYh2wv6nASnRcVo4KM+2qsf2TmDhg=",
       "dependencies": [
         "control",
         "foldable-traversable",
@@ -568,8 +567,8 @@
     },
     "now": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-mTyG4s8tps3XIf0jjV/lME2/QlwMzrQly2wqfSSUM3o=",
+      "version": "6.0.1",
+      "integrity": "sha256-9IMPKqV4R7++oDLS8yjwvoa9T7uooxx0rIS09Lyd6Ak=",
       "dependencies": [
         "datetime",
         "effect",
@@ -578,8 +577,8 @@
     },
     "nullable": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-CDAZk+L9Sc0GCFTkE8n+qdp4Ys8avvnkU+m2hVALt7M=",
+      "version": "6.0.1",
+      "integrity": "sha256-nPrNpaQnNCqeigXrR4f3o8q8xSdO4oPUoNf95bA/2NY=",
       "dependencies": [
         "functions",
         "maybe",
@@ -588,8 +587,8 @@
     },
     "numbers": {
       "type": "registry",
-      "version": "9.0.1",
-      "integrity": "sha256-ZydYckgwRAnRaFC7pu6fADhzdwX+UqHZrfJyet64zls=",
+      "version": "9.0.2",
+      "integrity": "sha256-3juOFCTpo2I/TVPrQBWEsN/DYD2cf78313mwgMHZALQ=",
       "dependencies": [
         "functions",
         "maybe",
@@ -598,8 +597,8 @@
     },
     "ordered-collections": {
       "type": "registry",
-      "version": "3.2.0",
-      "integrity": "sha256-NaEXc2cz/7lJfxPWEja4XlZbGxuRqJwFKQJjsJf51kQ=",
+      "version": "3.3.0",
+      "integrity": "sha256-trasEWonNO3WyIiH/ZHBWbqMi7miz68KMavwSvyI+zk=",
       "dependencies": [
         "arrays",
         "control",
@@ -619,8 +618,8 @@
     },
     "orders": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-nSMxZK7wxyDULkjZqvMyB71mVo6b0AyLLHosDVbv1XM=",
+      "version": "6.0.1",
+      "integrity": "sha256-sVJ+CN67gHhWeqlKvMFH3pi2aepmC2gflZ8GFiN1pSE=",
       "dependencies": [
         "newtype",
         "prelude"
@@ -628,8 +627,8 @@
     },
     "parallel": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-bAGpVhrFz2IyHkA4MR7+tE/19FZ7dzYBdYPgK5svkqw=",
+      "version": "7.0.1",
+      "integrity": "sha256-jRaSRcLvz6a817/6dPLXDP50Q6ATG2h190ra1kGhbZs=",
       "dependencies": [
         "control",
         "effect",
@@ -646,8 +645,8 @@
     },
     "partial": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-mdrlJBAgFMh79hNRW39uv7c+BwnnaOrAMmdh7+VhEhs=",
+      "version": "4.0.1",
+      "integrity": "sha256-3dTok9eSKSelG5Ha5k7rorwFAIFbSYHkmDXbGXGP5eM=",
       "dependencies": []
     },
     "pipes": {
@@ -673,14 +672,14 @@
     },
     "prelude": {
       "type": "registry",
-      "version": "6.0.2",
-      "integrity": "sha256-IqykrDRquGUD/LRSad7y75hZv3bUsGQ4knc8tdez8Qw=",
+      "version": "6.0.3",
+      "integrity": "sha256-tb47YmbR/2YKyzLqgE+s5Ilz9LBOwpUA3/zse7sJahU=",
       "dependencies": []
     },
     "profunctor": {
       "type": "registry",
-      "version": "6.0.1",
-      "integrity": "sha256-Ow0mJC+PIIRq/a3mzCWY5vxuTgR/e+Ee68+mWeSRnWY=",
+      "version": "6.0.2",
+      "integrity": "sha256-0MW16E/bWx94zNQGS7iLnU8M/EN+zfugrlqOr3coiWM=",
       "dependencies": [
         "control",
         "distributive",
@@ -737,8 +736,8 @@
     },
     "record": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-WQ8fqp4X1wTA70J4qUcPW4Z7DCwx6e5KJnT/EuTdWSc=",
+      "version": "4.0.1",
+      "integrity": "sha256-HcobvK5HoDEmh5pT9A2LgUujPiEbKlVOFZ+3qWnKbRI=",
       "dependencies": [
         "functions",
         "prelude",
@@ -747,8 +746,8 @@
     },
     "refs": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-KKD5G9dR2SauuDGULUJsxjqDOEi1Jqm+2Sq5U2mY8YU=",
+      "version": "6.0.1",
+      "integrity": "sha256-CvpOBEdKYOKR6P84MDL9pzQk0U2fCkwkVD7LwlusfGA=",
       "dependencies": [
         "effect",
         "prelude"
@@ -756,8 +755,8 @@
     },
     "safe-coerce": {
       "type": "registry",
-      "version": "2.0.0",
-      "integrity": "sha256-EJrxtKt5xC7TYjBZrSBO/J7Aw3DmtilYjt4olpAXWVc=",
+      "version": "2.0.1",
+      "integrity": "sha256-/VIgkB3fRq68tyOyNUHSHa0LepCHkHpaHanppsdLPN8=",
       "dependencies": [
         "unsafe-coerce"
       ]
@@ -798,8 +797,8 @@
     },
     "st": {
       "type": "registry",
-      "version": "6.2.0",
-      "integrity": "sha256-WI4MEkkwUd4pnwZQ3G8VKWgX5t1RSNJludm5e9boaRo=",
+      "version": "6.2.1",
+      "integrity": "sha256-SdFaJ2ms+GjURXKw8bZh1+mls849ViGFnqDXl8UFEEc=",
       "dependencies": [
         "effect",
         "partial",
@@ -810,8 +809,8 @@
     },
     "strings": {
       "type": "registry",
-      "version": "6.0.1",
-      "integrity": "sha256-FNto2hoNW5Da6W6crIk77YXMagBvOGHZE1kO7eZ1vLM=",
+      "version": "6.1.0",
+      "integrity": "sha256-tC4t5yGk32oFg7xqCFM+NPTmyWYUka3B9WhAJP99UEM=",
       "dependencies": [
         "arrays",
         "control",
@@ -833,8 +832,8 @@
     },
     "tailrec": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-xrorCfP0xV1wubs27idQCHQqdvSUuqmmL/am7Ji1wVU=",
+      "version": "6.1.1",
+      "integrity": "sha256-gmLz+c/dasLuy1keTI7yvbf2OYi949FLagTA3C2yVsM=",
       "dependencies": [
         "bifunctors",
         "effect",
@@ -848,8 +847,8 @@
     },
     "transformers": {
       "type": "registry",
-      "version": "6.1.0",
-      "integrity": "sha256-QJmgNT/y7ljPHSsXaW4zxF/982BFiQ90KNL1g/NtEOQ=",
+      "version": "6.1.1",
+      "integrity": "sha256-QWevjKsADsjLelKXZ86kdcp259wI1hV5FhPFT1uGNis=",
       "dependencies": [
         "control",
         "distributive",
@@ -870,8 +869,8 @@
     },
     "tuples": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-BKy7EfK8S1KeTCwyWqyW1wwcpSAQuh3IsczSVgS6fzY=",
+      "version": "7.0.1",
+      "integrity": "sha256-ODgXppUwepsGCvyB/3EgxIGHGytTGfqBXpl7QRsp+kM=",
       "dependencies": [
         "control",
         "invariant",
@@ -880,14 +879,14 @@
     },
     "type-equality": {
       "type": "registry",
-      "version": "4.0.1",
-      "integrity": "sha256-BBqYOSnAKmayRvR5mtZoCf4SlYs2ipatD/+5nQx73aw=",
+      "version": "4.0.2",
+      "integrity": "sha256-EECg/GFeU/SlM3ZVVj9aaSk/YSOpvb2l/rXjxtHs+dY=",
       "dependencies": []
     },
     "typelevel-prelude": {
       "type": "registry",
-      "version": "7.0.0",
-      "integrity": "sha256-+pHi14/40mTj/+lmCWqL0T7iXIXD1+NSg/KItyyoB0A=",
+      "version": "7.0.1",
+      "integrity": "sha256-H8O/TlzdBus1+ZM7xVXKXztcjVDlt/1Z5TrCUFXJsDg=",
       "dependencies": [
         "prelude",
         "type-equality"
@@ -895,8 +894,8 @@
     },
     "unfoldable": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-BK/6By1sKp/ztk+9CF3q43SV0QDTLVdsGqFerKHSmbg=",
+      "version": "6.0.1",
+      "integrity": "sha256-rsF4tKaJi8zvCFtoO4qw9uLrc6fzbSY+8KmiHx6CF7Q=",
       "dependencies": [
         "foldable-traversable",
         "maybe",
@@ -907,14 +906,14 @@
     },
     "unsafe-coerce": {
       "type": "registry",
-      "version": "6.0.0",
-      "integrity": "sha256-0L1QsaY20OILjfU5TV72d3U/tSjhmL9hJ32WMp857Lk=",
+      "version": "6.0.1",
+      "integrity": "sha256-EWQVn1FKBk8WggRQhs+5oYkj5r9BNmb2j1gDITxhH6o=",
       "dependencies": []
     },
     "unsafe-reference": {
       "type": "registry",
-      "version": "5.0.0",
-      "integrity": "sha256-ttSJTQUnK8AK2eGOsfRxLUJEDPL6pnmExjbiOqfwC6I=",
+      "version": "5.0.1",
+      "integrity": "sha256-9xGgUy0FCj0a0H0iawUn/JvJsYDlY2qBXOQPqdNZrTY=",
       "dependencies": [
         "prelude"
       ]
@@ -936,8 +935,8 @@
     },
     "web-events": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-wZNeldG0OU+8qGycUJ9e6vxf1/GC4Ep4OlRMhvjs9LA=",
+      "version": "4.0.1",
+      "integrity": "sha256-grg3FYee7cN0HAJkjLsvQCIyzqHD874d/uXi/ztbqGo=",
       "dependencies": [
         "datetime",
         "effect",
@@ -953,8 +952,8 @@
     },
     "web-file": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-txsdkeWBKU/+5v9m5c6kysgJQSDyV1r7MHaeT4STpjQ=",
+      "version": "4.0.1",
+      "integrity": "sha256-a13aH57xdTgf13SEcK15BdhoJnhiBc5O1ny3lbWETf8=",
       "dependencies": [
         "datetime",
         "effect",
@@ -975,8 +974,8 @@
     },
     "web-html": {
       "type": "registry",
-      "version": "4.1.1",
-      "integrity": "sha256-yOuZJGUxFrivHKpo/jKuKzFZaq6PPPE64ftSysXFssk=",
+      "version": "4.1.2",
+      "integrity": "sha256-p2xgGTdsuFLFcayBbaU5fu5uXCJr3vuyk2P/pcKHLhk=",
       "dependencies": [
         "effect",
         "enums",
@@ -997,8 +996,8 @@
     },
     "web-storage": {
       "type": "registry",
-      "version": "5.0.0",
-      "integrity": "sha256-YJfos55oeKtBStNfoWfeflSy8j+4IDym5eaZtIY7YM4=",
+      "version": "5.0.1",
+      "integrity": "sha256-AtqgzO0QNy37t6I/lzCddM1eMzkHVVyrOP3x7uNf1xY=",
       "dependencies": [
         "effect",
         "maybe",
@@ -1010,8 +1009,8 @@
     },
     "web-touchevents": {
       "type": "registry",
-      "version": "4.0.0",
-      "integrity": "sha256-H02c53BJlHDlAgogj/x8bM7PagJjhMMrMPYy9I7Rf0s=",
+      "version": "4.0.1",
+      "integrity": "sha256-iVnt17C7bQjy2F6Vi5zFdupcxuqeI7pT0Kiy7krPHJk=",
       "dependencies": [
         "functions",
         "maybe",
@@ -1024,8 +1023,8 @@
     },
     "web-uievents": {
       "type": "registry",
-      "version": "5.0.0",
-      "integrity": "sha256-yh9uVLIGu8wE1+jwLehtfsRfR1eyiShhIMMhBPqKybE=",
+      "version": "5.0.1",
+      "integrity": "sha256-THHtV0UGBSisc7hL8Yed8IkVWAagSUk1AHEnaMRrbvc=",
       "dependencies": [
         "effect",
         "enums",
